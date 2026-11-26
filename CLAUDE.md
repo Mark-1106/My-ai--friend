@@ -1,13 +1,13 @@
 # my-ai-team (AI 부서원 플러그인, 공개 저장소)
 
-Claude Code 플러그인 겸 마켓플레이스. 공통 부서원 10명, 팀 운영 규칙, 디자인 스킬이 들어 있어요. 다른 저장소의 `.claude/settings.json`에서 불러다 써요.
+Claude Code 플러그인 겸 마켓플레이스. 공통 부서원 11명, 팀 운영 규칙, 디자인 스킬이 들어 있어요. 다른 저장소의 `.claude/settings.json`에서 불러다 써요.
 
 ## ⚠️ 공개 저장소 규칙
 - 이 저장소는 **공개**예요. 앱 이름, 사업 계획, 결제 관련 정보, 작업 결과물(아이디어·기획서·마케팅 글)은 **여기에 적거나 저장하지 않아요.**
 - 그런 내용은 사장님의 비공개 본부 저장소나 각 프로젝트 저장소에 적어요.
 
 ## 파일 구조
-- `agents/*.md`: 부서원 10명 (이름, 설명, 모델, 도구, 지시사항)
+- `agents/*.md`: 부서원 11명 (이름, 설명, 모델, 도구, 지시사항)
 - `hooks/team-rules.md`: 세션 시작 때 자동으로 들어가는 팀 규칙
 - `skills/`: 디자인 스킬 (web-design-guidelines·Vercel, hallmark·Together AI, Emil Kowalski 스킬 8개; 모두 MIT, 원본 그대로, 각 폴더에 NOTICE.md)
 - `.claude-plugin/plugin.json`, `marketplace.json`: 플러그인 정보와 **버전**

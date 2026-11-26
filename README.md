@@ -1,6 +1,6 @@
 # my-ai-team
 
-코딩 초보 사장님을 위한 **AI 부서원 10명** 모음입니다.
+코딩 초보 사장님을 위한 **AI 부서원 11명** 모음입니다.
 Claude Code에 한 번 설치하면 모든 프로젝트에서 쓸 수 있어요.
 
 ## 설치
@@ -30,6 +30,7 @@ Claude Code에서 아래 두 줄을 차례로 입력하세요.
 | sales-writer | sonnet | 전단지, 영업 멘트, 프랜차이즈 제안서 | marketing/만 |
 | store-writer | haiku | 플레이스토어 설명, 키워드, 업데이트 소개 | marketing/만 |
 | game-designer | sonnet | 게임 기획서 (규칙, 밸런스, 레벨) | design/만 |
+| legal-checker | sonnet | 한국 법 점검 (개인정보, 결제, 환불, 약관, 광고, 청소년·게임 등급, 저작권). 출처를 붙이고, 중요한 건 "전문가 확인 필요"로 표시 | 본부 저장소만 |
 | game-developer | sonnet | 기획서대로 게임 코드 만들기, 버그 수정 | ✅ 함 (games/) |
 
 마케팅 담당은 **앱 코드를 읽고 실제로 있는 기능만** 홍보하며, 결과물은 각 앱 저장소의 `marketing/` 폴더에 저장합니다.
@@ -57,6 +58,7 @@ tester로 빌드 돌려봐
 marketer로 이 앱 마케팅 전략 짜고, sns-writer로 인스타 글 3개 써줘
 game-designer로 점프 게임 기획서 써줘
 game-developer로 그 기획서대로 게임 만들어줘
+legal-checker로 이 앱 출시 전에 법에 걸리는 거 없는지 봐줘
 ```
 
 ## 추천 작업 순서
