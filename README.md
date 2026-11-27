@@ -35,6 +35,10 @@ Claude Code에서 아래 두 줄을 차례로 입력하세요.
 
 마케팅 담당은 **앱 코드를 읽고 실제로 있는 기능만** 홍보하며, 결과물은 각 앱 저장소의 `marketing/` 폴더에 저장합니다.
 
+## 함께 들어 있는 외부 플러그인
+
+- **auto-handoff** (Alex Hillman, MIT): 대화가 너무 길어지면 요약을 쓰고 새 세션으로 자동으로 넘겨줘요. 토큰 절약용. 설치: `/plugin install auto-handoff@my-ai-team`
+
 ## 디자인 스킬
 
 - **web-design-guidelines** (Vercel, MIT): 완성된 화면을 접근성·폼·포커스·성능 등 규칙 100개 이상으로 점검해요. "화면 점검해줘", "디자인 검사해줘"라고 하면 쓰여요.

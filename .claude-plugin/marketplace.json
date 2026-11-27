@@ -1,12 +1,23 @@
 {
   "name": "my-ai-team",
-  "owner": { "name": "mark-1106" },
+  "owner": {
+    "name": "mark-1106"
+  },
   "plugins": [
     {
       "name": "my-ai-team",
       "source": "./",
       "description": "코딩 초보 사장님을 위한 AI 부서원 11명: 아이디어, 원인 분석, 코드 검토, 테스트, 마케팅, SNS, 영업, 스토어, 게임 기획, 게임 개발, 법률 점검",
       "version": "1.8.0"
+    },
+    {
+      "name": "auto-handoff",
+      "source": {
+        "source": "github",
+        "repo": "alexknowshtml/claude-auto-handoff",
+        "sha": "8d762ce726c962268e2dbe24c1c60f0889a2fcde"
+      },
+      "description": "대화가 너무 길어지면 요약(브리프)을 쓰고 새 세션으로 자동으로 넘겨줘요 (Alex Hillman, MIT)"
     }
   ]
 }
