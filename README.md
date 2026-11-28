@@ -46,6 +46,7 @@ Claude Code에서 아래 두 줄을 차례로 입력하세요.
 - **Emil Kowalski 스킬 8개** (MIT): emil-design-eng(화면 다듬기), animate(애니메이션), choreograph(여러 요소 함께 움직이기), mobile-native(폰에서 앱처럼), gestures(스와이프·드래그), break-ui(최악의 데이터로 시험), learn-taste(사장님 디자인 취향을 규칙으로 저장), pick-ui-library(부품 고르기)
 - **pixelfx** (patch.gg, MIT): 불·폭발·번개·마법 같은 픽셀 게임 효과 244개를 코드로 넣고, 새 효과도 만들어요. "폭발 효과 넣어줘"라고 하면 쓰여요.
 - **karpathy-guidelines** (forrestchang, MIT): AI가 짐작하거나, 코드를 부풀리거나, 안 건드릴 곳을 고치는 실수를 막는 규칙 4개. 코드 작업 때 항상 따라요.
+- **security-audit** (Cloudflare, MIT): 앱 코드에서 해킹 구멍(개인정보 노출, 로그인 우회, 비밀 키 노출 등)을 찾아 위험도와 고치는 방법을 알려 줘요. 전체 검사는 토큰을 많이 써서 출시 직전에 "보안 검사해줘"라고 할 때만 써요.
 - **frontend-design** (Anthropic 공식): 각 저장소 설정에서 함께 설치돼요. 뻔한 AI 디자인 대신 주제에 맞는 디자인을 만들어요.
 
 ## 아이디어팀 의견 (자동)
