@@ -9,7 +9,7 @@ Claude Code 플러그인 겸 마켓플레이스. 공통 부서원 11명, 팀 운
 ## 파일 구조
 - `agents/*.md`: 부서원 11명 (이름, 설명, 모델, 도구, 지시사항)
 - `hooks/team-rules.md`: 세션 시작 때 자동으로 들어가는 팀 규칙
-- `skills/`: 디자인 스킬 (web-design-guidelines·Vercel, hallmark·Together AI, Emil Kowalski 스킬 8개; 모두 MIT, 원본 그대로, 각 폴더에 NOTICE.md)
+- `skills/`: 디자인 스킬 (web-design-guidelines·Vercel, hallmark·Together AI, Emil Kowalski 스킬 8개, pixelfx·patch.gg, karpathy-guidelines; 모두 MIT, 원본 그대로, 각 폴더에 NOTICE.md)
 - `.claude-plugin/plugin.json`, `marketplace.json`: 플러그인 정보와 **버전**
 - `README.md`: 부서원 목록과 설치·사용법
 
