@@ -1,6 +1,6 @@
 # my-ai-team
 
-코딩 초보 사장님을 위한 **AI 부서원 11명** 모음입니다.
+코딩 초보 사장님을 위한 **AI 부서원 13명** 모음입니다.
 Claude Code에 한 번 설치하면 모든 프로젝트에서 쓸 수 있어요.
 
 ## 설치
@@ -31,6 +31,8 @@ Claude Code에서 아래 두 줄을 차례로 입력하세요.
 | store-writer | haiku | 플레이스토어 설명, 키워드, 업데이트 소개 | marketing/만 |
 | game-designer | sonnet | 게임 기획서 (규칙, 밸런스, 레벨) | design/만 |
 | legal-checker | sonnet | 한국 법 점검 (개인정보, 결제, 환불, 약관, 광고, 청소년·게임 등급, 저작권). 출처를 붙이고, 중요한 건 "전문가 확인 필요"로 표시 | 본부 저장소만 |
+| silent-failure-hunter | sonnet | 실패했는데 성공처럼 보이는 숨은 오류 찾기 (everything-claude-code, MIT, 원본 그대로) | ❌ 안 함 |
+| opensource-sanitizer | sonnet | 공개 저장소에 올리기 전 비밀 키·개인정보 유출 검사 (everything-claude-code, MIT, 원본 그대로) | ❌ 안 함 |
 | game-developer | sonnet | 기획서대로 게임 코드 만들기, 버그 수정 | ✅ 함 (games/) |
 
 마케팅 담당은 **앱 코드를 읽고 실제로 있는 기능만** 홍보하며, 결과물은 각 앱 저장소의 `marketing/` 폴더에 저장합니다.
@@ -47,6 +49,7 @@ Claude Code에서 아래 두 줄을 차례로 입력하세요.
 - **pixelfx** (patch.gg, MIT): 불·폭발·번개·마법 같은 픽셀 게임 효과 244개를 코드로 넣고, 새 효과도 만들어요. "폭발 효과 넣어줘"라고 하면 쓰여요.
 - **karpathy-guidelines** (forrestchang, MIT): AI가 짐작하거나, 코드를 부풀리거나, 안 건드릴 곳을 고치는 실수를 막는 규칙 4개. 코드 작업 때 항상 따라요.
 - **security-audit** (Cloudflare, MIT): 앱 코드에서 해킹 구멍(개인정보 노출, 로그인 우회, 비밀 키 노출 등)을 찾아 위험도와 고치는 방법을 알려 줘요. 전체 검사는 토큰을 많이 써서 출시 직전에 "보안 검사해줘"라고 할 때만 써요.
+- **click-path-audit** (everything-claude-code, MIT): 버튼을 하나씩 따라가며 "따로는 되는데 같이 누르면 꼬이는" 버그를 찾아요.
 - **frontend-design** (Anthropic 공식): 각 저장소 설정에서 함께 설치돼요. 뻔한 AI 디자인 대신 주제에 맞는 디자인을 만들어요.
 
 ## 아이디어팀 의견 (자동)
