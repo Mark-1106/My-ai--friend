@@ -50,7 +50,7 @@ Claude Code에서 아래 두 줄을 차례로 입력하세요.
 - **karpathy-guidelines** (forrestchang, MIT): AI가 짐작하거나, 코드를 부풀리거나, 안 건드릴 곳을 고치는 실수를 막는 규칙 4개. 코드 작업 때 항상 따라요.
 - **security-audit** (Cloudflare, MIT): 앱 코드에서 해킹 구멍(개인정보 노출, 로그인 우회, 비밀 키 노출 등)을 찾아 위험도와 고치는 방법을 알려 줘요. 전체 검사는 토큰을 많이 써서 출시 직전에 "보안 검사해줘"라고 할 때만 써요.
 - **click-path-audit** (everything-claude-code, MIT): 버튼을 하나씩 따라가며 "따로는 되는데 같이 누르면 꼬이는" 버그를 찾아요.
-- **유튜브 스킬 6개** (Jake Schincariol, MIT): yt-script(아이디어 → 대본, 첫마디 5개에 점수), yt-shorts(긴 영상에서 쇼츠로 자를 부분 고르기), yt-package(제목+썸네일 문구), yt-seo(설명란·태그), yt-plan(주간 업로드 일정), yt-comment(댓글 정리·답글). 글만 써 주고 영상은 만들지 않아요. 말투 파일 `~/.claude/youtube/voice.md`가 있으면 그 말투를 따라요.
+- **유튜브 스킬 11개** (Jake Schincariol, MIT): yt-script(아이디어 → 대본, 첫마디 5개에 점수), yt-shorts(긴 영상에서 쇼츠로 자를 부분 고르기), yt-package(제목+썸네일 문구), yt-seo(설명란·태그), yt-plan(주간 업로드 일정), yt-comment(댓글 정리·답글), yt-edit(긴 영상 편집 목록: 끊긴 곳·군말·다시 말한 곳), yt-chapters(챕터 만들기), yt-retention(시청 기록 분석), yt-audit(채널 점검), yt-viral(잘되는 영상 순위). 글만 써 주고 영상은 만들지 않아요. 말투 파일 `~/.claude/youtube/voice.md`가 있으면 그 말투를 따라요.
 - **frontend-design** (Anthropic 공식): 각 저장소 설정에서 함께 설치돼요. 뻔한 AI 디자인 대신 주제에 맞는 디자인을 만들어요.
 
 ## 아이디어팀 의견 (자동)
